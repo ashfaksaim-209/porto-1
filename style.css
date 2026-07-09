@@ -1,1 +1,312 @@
+
+
+*
+ {
+margin: 0%;
+box-sizing:border-box;
+padding: 0%;
+font-family: "Open Sans", sans-serif;
+ }  
+img{
+    width: auto;
+    height: auto;
+
+}
+
+
+ #bg-color
+ {
+    background-color: #fff8f3FF;
+ }
+.common-btn
+{
+    background-color:#fd6e0aFf ;
+    font-weight: bold;
+    padding: 8px 6px;
+    border-radius: 10px;
+    font-size: 22px;
+    color: #ffff;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+
+}
+.outline-btn
+{
+     background-color:white ;
+    font-weight: bold;
+    padding: 8px 6px;
+    border-radius: 10px;
+    font-size: 22px;
+    color: #fd6e0aFf;
+    border: 2px solid #fd6e0aFf;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-left: 5px;
+}
+
+/* width */
+.hero-width
+{
+max-width: 1200px;
+margin:auto;
+
+
+}
+
+/* header
+{
+    background-color: red;
+} */
+#logo
+{
+font-weight: bold; 
+font-family: "Open Sans", sans-serif;
+
+} 
+#logor
+{
+     color: #fd6e0aFf;
+}
+
+
+ nav
+ {
+     
+    display:flex;
+    justify-content:space-between ;
+    max-width:1200px;
+     
+ }
+
+
+ ul
+ {
+    display:flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 10px;
+    text-decoration: none;
+    align-items: center;
+ }
+
+   ul li a
+ {
+text-decoration:none;
+ }
+
+
+
+ .container
+ {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin:0px 32PX;
+
+ }
+
+
+ .hero-left h2
+ {
+     font-size: 40px;    
+     font-weight:900;
+
+ }
+
+ .hero-left p
+ {
+    font-size: 30px;
+    font-weight: 500 ;
+ }  
+  
+
+
+
+ /* im doing by my own j */
+
+.about
+{
+   width: 900px;
+   margin: 100px auto;
+   padding: 60px;background-color: #FFF8F3;
+   border-radius:10px;
+   text-align: center;
+}
+
+
+.about-info
+{
+display: flex;
+justify-content: space-between;
+     margin-top:40 ;
+     cursor: pointer;
+}
+
+.about p {
+   margin-bottom: 40px;
+}
+
+
+.what-i-do-container
+{
+width: 900px;
+margin: 100px auto;
+ /* align-items: center; */
+ text-align: center;
  
+}
+.what-i-do
+{
+   display: flex;
+   /* justify-content: space-between; */
+   gap: 30px;
+   /* align-items: center; */
+   margin-top: 20px;
+
+}    
+
+#pera
+{
+   width: 800px;
+   margin: 20 auto 60px;
+   padding-bottom: 50px;
+
+}
+
+.what-i-do div img {
+border-radius: 15px;
+object-fit: cover;
+
+}
+
+.what-i-do div
+{
+text-align: left;
+} 
+
+/* footer start */
+
+ /* .contact{
+
+    width:1100px;
+
+    margin:120px auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    background:#FFF8F3;
+
+    padding:100px;
+
+}
+
+.left{
+
+    width:45%;
+
+}
+
+.right{
+
+    width:45%;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+}
+
+textarea{
+
+    width:100%;
+
+    height:150px;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+}
+
+button{
+
+    padding:15px 30px;
+
+    background:orange;
+
+    color:white;
+
+    border:none;
+
+} */
+
+
+footer
+{
+   width:1200px;
+   margin:120px auto;
+   display:flex;
+   justify-content:space-between;
+   background-color: #FFF8F3;
+   padding: 100px;
+   gap: 20px;
+}
+
+#left
+{
+   width: 45%;
+}
+#right{
+
+   width: 45%;
+}
+
+input{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+   border: none;
+}
+
+textarea{
+
+    width:100%;
+
+    height:150px;
+
+    padding:15px;
+
+    margin-bottom:20px;
+    border: none;
+
+}
+button{
+    border-radius: 15px;
+    padding:15px 30px;
+
+    background:orange;
+
+    color:white;
+
+    border:none;}
+
+    #right p
+    {
+      margin-top: 10px;
+    }
+   #left h2
+   {
+      padding-top:10px;
+   }
